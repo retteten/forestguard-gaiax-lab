@@ -1,0 +1,10 @@
+# The library in lib/ imports nothing outside the Python standard library
+# (dataclasses, datetime, enum, hashlib, json, time, typing, uuid).
+# Everything below is only needed to *run* the notebooks and the tests.
+
+jupyterlab   # to open and execute the .ipynb files; `notebook` works just as well
+pytest       # to run tests/test_blockchain.py
+
+# Optional: notebook 03 prints the installed web3.py version if the package is
+# present and a short hint if it is not. It is not required for anything here.
+# web3

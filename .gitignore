@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Project-specific: nothing here writes data, but keep generated artefacts out
+# if you extend the notebooks (Besu chain data, generated configs, exports).
+data/
+keys/
+genesis.json
+docker-compose.generated.yml
+*.log
